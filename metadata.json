@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MetaBuild SaaS - Metaverse Construction Co.",
+  "description": "A comprehensive AI-augmented construction management platform for real-time visibility into expenses, site progress, and client approvals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
